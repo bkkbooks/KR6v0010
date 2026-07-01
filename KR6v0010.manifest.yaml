@@ -1,0 +1,60 @@
+canonical_identifier: bkk:krp/KR6v0010/v1
+canonical_location: https://kanripo.org/bkk/KR6v0010/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說孝順子修行成佛經
+  identifiers:
+    alt_id:
+    - W01n0009
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW01/ZW01n0009.xml
+    old_id: ZW01n0009
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0010_000.yaml, hash: 'sha256:f8879b28665f563412df04c8a5bb8c84314656673d28002e5a4f64b3e7f07eb7'}
+  - {seq: 1, filename: KR6v0010_001.yaml, hash: 'sha256:6928f718b98c76cd638d09d81c272ef331f17db61cbe3e8e40540f174ba42849'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0010_000.markers.yaml, hash: 'sha256:301b2a216a10c050d54b93f92f80be9a9e62c8dfc80a29b4f6fc0ef92db94bd6'}
+  - {seq: 1, role: markers, filename: assets/KR6v0010_001.markers.yaml, hash: 'sha256:c57fe50534779cdd574cc5abde6358d60807649429bc2e6f2e6d68f4e2a56b13'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0010_ZW_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 題解
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0010_ZW_000-mulu-2
+    span:
+    - front
+    - 454
+    - 454
+  label: 錄文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0010_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 3085
+  label: 佛說孝順子修行成佛經
+  type: juan
+  level: 1
+hash: sha256:2ca986be6cfca71770b3a42e261279152093df195b8a7378220b66c767d5b6bf
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: ZW
