@@ -16,11 +16,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR6v0010_000.yaml, hash: 'sha256:f8879b28665f563412df04c8a5bb8c84314656673d28002e5a4f64b3e7f07eb7'}
-  - {seq: 1, filename: KR6v0010_001.yaml, hash: 'sha256:6928f718b98c76cd638d09d81c272ef331f17db61cbe3e8e40540f174ba42849'}
+  - {seq: 0, filename: KR6v0010_000.yaml, hash: 'sha256:e926c847fa6fa4aa283d26763da264fd53eb0b8a7ffb79f7ebe57eb197823ee2'}
+  - {seq: 1, filename: KR6v0010_001.yaml, hash: 'sha256:087f04907010238398ba9d18fb8229f5bd1fa0254d7a1b920fd5613972a1ab15'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0010_000.markers.yaml, hash: 'sha256:301b2a216a10c050d54b93f92f80be9a9e62c8dfc80a29b4f6fc0ef92db94bd6'}
-  - {seq: 1, role: markers, filename: assets/KR6v0010_001.markers.yaml, hash: 'sha256:c57fe50534779cdd574cc5abde6358d60807649429bc2e6f2e6d68f4e2a56b13'}
+  - {seq: 0, role: markers, filename: assets/KR6v0010_000.markers.yaml, hash: 'sha256:5d91efe804130b85fb759d1d64284ca9bdb1589d846361dbee9f386bf9bd0b0b'}
+  - {seq: 1, role: markers, filename: assets/KR6v0010_001.markers.yaml, hash: 'sha256:556955beb45c6fe90a0c4522c8a614c42c985a8bee8ce40c611101bc53812119'}
 table_of_contents:
 - ref:
     seq: 0
@@ -52,9 +52,6 @@ table_of_contents:
   label: 佛說孝順子修行成佛經
   type: juan
   level: 1
-hash: sha256:2ca986be6cfca71770b3a42e261279152093df195b8a7378220b66c767d5b6bf
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:57db64f3c8310506be2dcdf224c519720696ff876dffdc5fa11f77f73def04e5
 editions:
 - short: ZW
