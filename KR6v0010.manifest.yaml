@@ -16,17 +16,17 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR6v0010_000.yaml, hash: 'sha256:38b4ea11eeea69266cbd4917026a4f0df934e5025aa72f9c5e8f2e2dcb24e485'}
+  - {seq: 0, filename: KR6v0010_000.yaml, hash: 'sha256:5415a3d361c85286945470cc2d18913520e0eec85d4e855b733bf8c50bd00859'}
   - {seq: 1, filename: KR6v0010_001.yaml, hash: 'sha256:564f0e3307055f5a952df18ad0206fc6d40b22238b59dbac1121d62999ab1af9'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0010_000.markers.yaml, hash: 'sha256:fab703065554b9496f682e618f24eb48671eec62d730db35cbfd42aaabbd794d'}
+  - {seq: 0, role: markers, filename: assets/KR6v0010_000.markers.yaml, hash: 'sha256:e945f42a97c639c2bac7c4cd705de5da9610018118d1da4c955df88be0de8dca'}
   - {seq: 1, role: markers, filename: assets/KR6v0010_001.markers.yaml, hash: 'sha256:ca50c3c07ae91e84044ec7e476f92e7ffccaae2b7bce1701ba0337e2c35a5828'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0010_ZW_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 題解
@@ -36,7 +36,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0010_ZW_000-mulu-2
     span:
-    - front
+    - body
     - 454
     - 454
   label: 錄文
@@ -52,7 +52,7 @@ table_of_contents:
   label: 佛說孝順子修行成佛經
   type: juan
   level: 1
-hash: sha256:b490577b7ef110bc61fe0a56cce41abea37a11d145368ca967864dce49c1358b
+hash: sha256:381986396a275d15f306ad620b870d65b0366bf943fc7b22d7558a91a86fa5ad
 editions:
 - short: ZW
 mappings:
